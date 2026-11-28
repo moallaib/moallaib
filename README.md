@@ -1,8 +1,10 @@
-<h1 align="center">Hi, I'm Ibraheem 🤖</h1>
+<p align="center">
+  <img src="header.svg" alt="Ibraheem Moalla, mechatronics engineer. I make fleets of robots act like one machine." width="100%" />
+</p>
 
 <p align="center">
-  <b>I make fleets of robots act like one machine.</b><br/>
-  Mechatronics engineer · Multi-robot coordination · Holonomic mobility
+  <a href="https://www.linkedin.com/in/ibraheem-moalla"><img src="https://img.shields.io/badge/LinkedIn-ibraheem--moalla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:moallaibraheem@gmail.com"><img src="https://img.shields.io/badge/Email-moallaibraheem%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
