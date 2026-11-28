@@ -11,6 +11,12 @@
   <img src="https://img.shields.io/badge/🗣️-Arabic_·_English_·_French-2ea44f?style=for-the-badge" />
 </p>
 
+<p align="center">
+  I'm a mechatronics engineer obsessed with getting robots to work <i>together</i>.<br/>
+  I've made two of them carry one pallet in sync, competed on the world stage at WRO,<br/>
+  and taught hundreds of hours of robotics to the next generation of builders.
+</p>
+
 ---
 
 ### 🚀 What I'm proud of
